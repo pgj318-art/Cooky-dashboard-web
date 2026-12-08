@@ -1,0 +1,31 @@
+{
+  "name": "부수입 대시보드",
+  "short_name": "부수입",
+  "description": "설문 패널 12곳의 포인트·출금 달성률과 오늘 응모한 경품을 한 화면에서 보는 대시보드",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "browser"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#f3f5fa",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
