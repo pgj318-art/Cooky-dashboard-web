@@ -1,13 +1,13 @@
 {
  "title": "부수입 대시보드",
  "today": "2026-12-09",
- "updated": "2026-12-09 11:55 KST",
+ "updated": "2026-12-09 12:25 KST",
  "summary": {
   "total_points": 507,
   "total_krw": 507,
   "rate_note": "패널별 1P = 1원 · 나우캐시 1캐시 = 1원",
-  "events_today": 14,
-  "events_note": "오전 06:27 5건 · 11:00 9건, 전부 0원",
+  "events_today": 15,
+  "events_note": "오전 06:27 5건 · 11:00 10건, 전부 0원",
   "panels_total": 12,
   "panels_registered": 6,
   "panels_pending": 4,
@@ -433,6 +433,17 @@
    "announce": "2026-12-14",
    "method": "무로그인 정책퀴즈 (정답 인문학)",
    "link": "https://bukgu.gwangju.kr/policyQuizForm.es?mid=a10202140100&pq_seq=289"
+  },
+  {
+   "slot": "오전",
+   "org": "서울특별시",
+   "title": "다음·서울시 「2026 서울시 10대 뉴스」 공익캠페인 투표",
+   "prize": "치킨 50명+커피 300명",
+   "people": "350명",
+   "deadline": "2026-12-18",
+   "announce": "2026-12-24",
+   "method": "무로그인 투표(뉴스 선택+성별·연령) — 한강 드론라이트쇼 1건 선택",
+   "link": "https://campaign.daum-kg.net/2026seoulnews/"
   }
  ],
  "persona": {
