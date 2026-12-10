@@ -1,13 +1,13 @@
 {
  "title": "부수입 대시보드",
  "today": "2026-12-10",
- "updated": "2026-12-10 12:05 KST",
+ "updated": "2026-12-10 14:30 KST",
  "summary": {
   "total_points": 507,
   "total_krw": 507,
   "rate_note": "패널별 1P = 1원 · 나우캐시 1캐시 = 1원",
-  "events_today": 11,
-  "events_note": "11:00 11건, 전부 0원 (구글폼 3 · 네이버폼 6 · 기관 자체 무로그인 2)",
+  "events_today": 12,
+  "events_note": "11:00 11건 + 14:18 1건(전쟁기념관 웹진 설문), 전부 0원 (구글폼 3 · 네이버폼 7 · 기관 자체 무로그인 2)",
   "panels_total": 12,
   "panels_registered": 6,
   "panels_pending": 4,
@@ -400,6 +400,17 @@
    "announce": "2026-12-18",
    "method": "무로그인 제보 (개선의견 제출)",
    "link": "https://www.reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do"
+  },
+  {
+   "slot": "추가",
+   "org": "전쟁기념관",
+   "title": "웹진 《WITH YOUR PERSPECTIVE》 2026 독자 의견 설문",
+   "prize": "배달의민족 상품권 5만원",
+   "people": "10명",
+   "deadline": "2026-12-13",
+   "announce": "2026-12-22",
+   "method": "네이버폼 (로그인 없이 · 2페이지 22문항)",
+   "link": "https://form.naver.com/response/CpaIiWRnHsP"
   }
  ],
  "persona": {
