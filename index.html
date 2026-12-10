@@ -300,7 +300,7 @@
       <div class="logo">₩</div>
       <div class="txt">
         <h1 class="title">부수입 대시보드</h1>
-        <div class="sub" id="subtitle">설문 패널 12곳 · 오늘 응모 10건</div>
+        <div class="sub" id="subtitle">설문 패널 12곳 · 오늘 응모 15건</div>
       </div>
     </div>
     <div class="top-right">
@@ -311,7 +311,7 @@
   <nav class="tabs wrap" aria-label="구역 이동">
     <a href="#summary">요약</a>
     <a href="#panels">설문 패널 12</a>
-    <a href="#events">오늘 응모 10</a>
+    <a href="#events">오늘 응모 15</a>
     <a href="#rules">운영 규칙 · 페르소나</a>
   </nav>
 </header>
@@ -361,14 +361,14 @@
 
   <section id="events">
     <div class="sec-head">
-      <h2>오늘(12/8) 응모한 경품·퀴즈 10건</h2>
+      <h2>오늘(12/10) 응모한 경품·퀴즈 15건</h2>
       <p>전부 0원 · 로그인·회원가입 없이 제출 완료</p>
     </div>
     <div class="ev-tools">
       <div class="chips" id="eventFilter">
-        <button class="chip on" data-f="all" type="button">전체 <b>10</b></button>
-        <button class="chip" data-f="오전" type="button">오전 7</button>
-        <button class="chip" data-f="오후" type="button">오후 3</button>
+        <button class="chip on" data-f="all" type="button">전체 <b>15</b></button>
+        <button class="chip" data-f="11시" type="button">11시 11</button>
+        <button class="chip" data-f="추가" type="button">추가 4</button>
       </div>
       <div class="note">발표일이 공지되지 않은 건은 ‘공지 없음’으로 표시</div>
     </div>
@@ -394,7 +394,7 @@
     <div class="foot-grid">
       <div>
         <b>기준</b><br>
-        패널 상태·포인트는 2026-12-08 각 사 마이페이지 확인분(가입 6곳·미가입 4곳·중단 2곳), 응모 내역은 12/8 제출 기록 기준입니다.<br>
+        패널 상태·포인트는 2026-12-10 각 사 마이페이지 확인분(가입 6곳·미가입 4곳·중단 2곳), 응모 내역은 12/10 제출 기록 기준입니다.<br>
         출금 기준은 각 사 공개 안내(리워드샵·나우캐시·FAQ·포인트샵)를 대조해 적었고, 실제 신청 화면과 다를 수 있습니다. 헤이폴 링크는 12/8 시점 열려 있던 설문입니다.
       </div>
       <div>
@@ -550,7 +550,7 @@ function render(d){
       const dl = fmtDate(e.deadline), an = fmtDate(e.announce);
       const n = el("article","ev");
       n.innerHTML =
-        '<div class="slot '+(e.slot==="오후"?"pm":"")+'">'+e.slot+'</div>'+
+        '<div class="slot '+(e.slot==="추가"?"pm":"")+'">'+e.slot+'</div>'+
         '<div><h3>'+esc(e.title)+'</h3><div class="org"><b>'+esc(e.org)+'</b> · '+esc(e.method)+'</div></div>'+
         '<div class="prize">'+esc(e.prize)+'<span>'+esc(e.people)+'</span></div>'+
         '<div class="dates"><span>마감 <b>'+dl.md+'('+dl.wd+')</b> <span class="dday">'+dday(e.deadline,d.today)+'</span></span>'+
