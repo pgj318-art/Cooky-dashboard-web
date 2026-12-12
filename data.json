@@ -1,473 +1,457 @@
 {
-  "title": "부수입 대시보드",
-  "today": "2026-12-11",
-  "updated": "2026-12-11 18:58 KST · 18:30 패널 순회 반영",
-  "summary": {
-    "total_points": 893,
-    "total_krw": 893,
-    "rate_note": "패널별 1P = 1원 · 나우캐시 1캐시 = 1원",
-    "events_today": 11,
-    "events_note": "11:00 정기 10건 + 오후 추가 1건(가톨릭 POLL) · 전부 0원·로그인 없음",
-    "panels_total": 12,
-    "panels_registered": 5,
-    "panels_pending": 4,
-    "panels_progress": 0,
-    "panels_blocked": 3,
-    "withdrawable": 1,
-    "first_target": "헤이폴 166P — 네이버페이 100P 단위 전환 가능(직접 전환) · 현금 1호는 라쿠텐 3,000P까지 2,532P, 두잇 10,000P까지 9,825P · 패널나우는 계정 이용 제한으로 54P 접근 불가"
+ "title": "부수입 대시보드",
+ "today": "2026-12-12",
+ "updated": "2026-12-12 12:25 KST · 11:00 정기 탐색 9건 반영",
+ "summary": {
+  "total_points": 893,
+  "total_krw": 893,
+  "rate_note": "패널별 1P = 1원 · 나우캐시 1캐시 = 1원",
+  "events_today": 9,
+  "events_note": "11:00 정기 9건 · 전부 0원·로그인 없음·SNS 미인증 (대구 동구 100 · 새만금 60+45 · 부산항만 50 · 국민연금 60 · 대전시설 40 · 영화진흥 20 · 시흥 10 · 창원문화재단 5)",
+  "panels_total": 12,
+  "panels_registered": 5,
+  "panels_pending": 4,
+  "panels_progress": 0,
+  "panels_blocked": 3,
+  "withdrawable": 1,
+  "first_target": "헤이폴 166P — 네이버페이 100P 단위 전환 가능(직접 전환) · 현금 1호는 라쿠텐 3,000P까지 2,532P, 두잇 10,000P까지 9,825P · 패널나우는 계정 이용 제한으로 54P 접근 불가"
+ },
+ "counts": {
+  "active": 5,
+  "progress": 0,
+  "pending": 4,
+  "blocked": 3
+ },
+ "panels": [
+  {
+   "name": "키위서베이",
+   "site": "kiwisurvey.kr",
+   "url": "https://kiwisurvey.kr",
+   "status": "active",
+   "points": 30,
+   "unit": "P",
+   "min_": 1000,
+   "min_label": "1,000P",
+   "route": "gift",
+   "route_label": "상품권 → 네이버페이",
+   "route_detail": "포인트몰에서 네이버페이·컬쳐랜드·편의점 모바일 상품권 교환 (현금 출금 없음)",
+   "note": "12/11 출석체크 +10P(12월 3일째, 누적 30P) · ‘자동화 수단 포인트 회수’ 공지 유지로 출석만 진행 · 로그인 후 참여 가능 설문 0건(제휴 탭 포함 0건) · 마케팅 미체크.",
+   "source": "포인트몰 안내 1,000P부터 즉시 교환",
+   "confidence": "ref",
+   "status_label": "가입 완료",
+   "pct": 3.0,
+   "remain": 970
   },
-  "counts": {
-    "active": 5,
-    "progress": 0,
-    "pending": 4,
-    "blocked": 3
-  },
-  "panels": [
+  {
+   "name": "두잇서베이",
+   "site": "dooit.co.kr",
+   "url": "http://dooit.co.kr/member/join1",
+   "status": "active",
+   "points": 175,
+   "unit": "P",
+   "min_": 10000,
+   "min_label": "10,000P",
+   "route": "cash",
+   "route_label": "현금 계좌",
+   "route_detail": "10,000원부터 10,000원 단위 · 매월 1~25일 신청, 익월 초 입금 · 수수료 500원 · 계좌 미등록",
+   "note": "12/11 출첵 +1P(누적 175P) · 이슈앤뉴스 2건 열림 — 2026년 비혼 인식(50P·약 4분·~12/14) · 2026년 언론 신뢰도(50P·약 4분·~12/11 마감) → 링크로 전달(응답은 직접) · 제휴 Cint·영상 시청 GMO 23P 제외 · 출금 10,000P·계좌 미등록.",
+   "source": "공식 FAQ 1P=1원 · 10,000원부터",
+   "confidence": "official",
+   "status_label": "가입 완료",
+   "pct": 1.8,
+   "remain": 9825,
+   "links": [
     {
-      "name": "키위서베이",
-      "site": "kiwisurvey.kr",
-      "url": "https://kiwisurvey.kr",
-      "status": "active",
-      "points": 30,
-      "unit": "P",
-      "min_": 1000,
-      "min_label": "1,000P",
-      "route": "gift",
-      "route_label": "상품권 → 네이버페이",
-      "route_detail": "포인트몰에서 네이버페이·컬쳐랜드·편의점 모바일 상품권 교환 (현금 출금 없음)",
-      "note": "12/11 출석체크 +10P(12월 3일째, 누적 30P) · ‘자동화 수단 포인트 회수’ 공지 유지로 출석만 진행 · 로그인 후 참여 가능 설문 0건(제휴 탭 포함 0건) · 마케팅 미체크.",
-      "source": "포인트몰 안내 1,000P부터 즉시 교환",
-      "confidence": "ref",
-      "status_label": "가입 완료",
-      "pct": 3.0,
-      "remain": 970
+     "label": "이슈앤뉴스 · 2026년 비혼에 대한 인식",
+     "pts": "50P · ~12/14",
+     "url": "https://www.dooit.co.kr/survey/view/index/197301"
     },
     {
-      "name": "두잇서베이",
-      "site": "dooit.co.kr",
-      "url": "http://dooit.co.kr/member/join1",
-      "status": "active",
-      "points": 175,
-      "unit": "P",
-      "min_": 10000,
-      "min_label": "10,000P",
-      "route": "cash",
-      "route_label": "현금 계좌",
-      "route_detail": "10,000원부터 10,000원 단위 · 매월 1~25일 신청, 익월 초 입금 · 수수료 500원 · 계좌 미등록",
-      "note": "12/11 출첵 +1P(누적 175P) · 이슈앤뉴스 2건 열림 — 2026년 비혼 인식(50P·약 4분·~12/14) · 2026년 언론 신뢰도(50P·약 4분·~12/11 마감) → 링크로 전달(응답은 직접) · 제휴 Cint·영상 시청 GMO 23P 제외 · 출금 10,000P·계좌 미등록.",
-      "source": "공식 FAQ 1P=1원 · 10,000원부터",
-      "confidence": "official",
-      "status_label": "가입 완료",
-      "pct": 1.8,
-      "remain": 9825,
-      "links": [
-        {
-          "label": "이슈앤뉴스 · 2026년 비혼에 대한 인식",
-          "pts": "50P · ~12/14",
-          "url": "https://www.dooit.co.kr/survey/view/index/197301"
-        },
-        {
-          "label": "이슈앤뉴스 · 2026년 언론 신뢰도",
-          "pts": "50P · ~12/11",
-          "url": "https://www.dooit.co.kr/survey/view/index/197296"
-        }
-      ]
-    },
-    {
-      "name": "라쿠텐 인사이트",
-      "site": "member.insight.rakuten.kr",
-      "url": "https://member.insight.rakuten.kr",
-      "status": "active",
-      "points": 468,
-      "unit": "P",
-      "min_": 3000,
-      "min_label": "현금 3,000P",
-      "route": "cash",
-      "route_label": "현금 계좌 (N페이 5,000P)",
-      "route_detail": "계좌 이체 3,000P부터(수수료 없음) · 네이버페이·문화상품권은 5,000P부터 · 계좌 미등록",
-      "note": "12/11 로그인·설문 탭 확인 — 참여 가능 설문 0건, 4일째 첫 주 방문 보너스는 리워드 내역에 아직 없음 · 잔액 468P 유지 · 남은 프로필 2종(직업·건강 +710P)은 민감정보 국외이전 동의 필요해 미완료 · 현금 3,000P까지 2,532P.",
-      "source": "공식 포인트샵 최소 조건 3,000원",
-      "confidence": "official",
-      "status_label": "가입 완료",
-      "pct": 15.6,
-      "remain": 2532
-    },
-    {
-      "name": "패널나우",
-      "site": "panelnow.co.kr",
-      "url": "https://www.panelnow.co.kr",
-      "status": "blocked",
-      "points": 54,
-      "unit": "P",
-      "min_": 2000,
-      "min_label": "2,000P",
-      "route": "cash",
-      "route_label": "현금 계좌 (N페이 3,000P)",
-      "route_detail": "현금 2,000P 단위(월~일 신청 → 다음 주 월~수 입금) · 네이버페이 3,000P · 계좌 미등록",
-      "note": "⚠️ 12/11 로그인 시 ‘사이트 이용 정책에 따라 현재 계정을 이용할 수 없어요 — 고객센터 문의’ 차단 → 설문·출석·잔액 확인 모두 불가(마지막 확인 잔액 54P). 12/10 ‘설문 응답 품질 문제’ 제한에 이은 계정 이용 제한.",
-      "source": "공식 FAQ 2,000P 단위",
-      "confidence": "official",
-      "status_label": "이용 제한",
-      "pct": 2.7,
-      "remain": 1946
-    },
-    {
-      "name": "헤이폴",
-      "site": "heypoll.co.kr",
-      "url": "https://www.heypoll.co.kr",
-      "status": "active",
-      "points": 166,
-      "unit": "P",
-      "min_": 100,
-      "min_label": "100P",
-      "route": "gift",
-      "route_label": "네이버페이 전환",
-      "route_detail": "네이버페이·CJ ONE·OK캐쉬백·L포인트·해피포인트로 100P 단위 전환 (현금 출금 없음 · 월 10만P 한도)",
-      "note": "12/11 출석체크 +1P(누적 166P · 이번 달 2일째) · 남은 것: 프로파일 서베이 6종(각 5P · 1일차 3 + 3일차 3) · 퀵서베이 2건(소비자 인식 2P 선착순 1.5배 732/2000 · 프렌즈 BI·광고 15P 37/40) · 투표 227건 · 서베이 0P · AI 대리 참여 금지 → 링크만 전달.",
-      "source": "공식 전환 안내 최소 100P · 100P 단위",
-      "links": [
-        {
-          "label": "프로파일 6종(각 5P)",
-          "pts": "30P",
-          "url": "https://www.heypoll.co.kr/profile-surveys"
-        },
-        {
-          "label": "퀵서베이 · 소비자 인식 조사",
-          "pts": "2P · 732/2000 · ~12/15",
-          "url": "https://www.heypoll.co.kr/survey/quick-surveys/718905"
-        },
-        {
-          "label": "퀵서베이 · 프렌즈 BI 및 광고",
-          "pts": "15P · 37/40 · ~12/16",
-          "url": "https://www.heypoll.co.kr/survey/quick-surveys/718897"
-        },
-        {
-          "label": "투표 227건",
-          "pts": "건당 1P",
-          "url": "https://www.heypoll.co.kr/survey/polls"
-        },
-        {
-          "label": "네이버페이 전환",
-          "pts": "100P 단위",
-          "url": "https://www.heypoll.co.kr/points?tab=transfers"
-        }
-      ],
-      "confidence": "ref",
-      "status_label": "가입 완료",
-      "pct": 100.0,
-      "remain": 0
-    },
-    {
-      "name": "나우앤서베이",
-      "site": "nownsurvey.com",
-      "url": "https://www.nownsurvey.com",
-      "status": "active",
-      "points": 0,
-      "unit": "나우캐시",
-      "min_": 10000,
-      "min_label": "10,000캐시",
-      "route": "cash",
-      "route_label": "현금 계좌",
-      "route_detail": "나우캐시 1캐시=1원 · 10,000캐시부터 본인 명의 계좌(수수료 없음) · 신청분 익월 5일 지급 · 캐시몰 상품 구매 가능",
-      "note": "12/11 로그인 확인(0캐시) · 패널 설문은 LG xboom(300캐시) 112/110 마감, 연구조사(500캐시)는 만 55~65세 조건부 · 설문 광장은 나우캐시 없는 학술·자기진단 설문뿐 · 웹 일일 출석 없음.",
-      "source": "공식 나우캐시 안내 10,000캐시 이상",
-      "confidence": "official",
-      "status_label": "가입 완료",
-      "pct": 0.0,
-      "remain": 10000
-    },
-    {
-      "name": "한국갤럽패널",
-      "site": "panel.gallup.co.kr",
-      "url": "https://panel.gallup.co.kr",
-      "status": "pending",
-      "points": 0,
-      "unit": "P",
-      "min_": 1000,
-      "min_label": "1,000P",
-      "route": "gift",
-      "route_label": "상품권 → 네이버페이",
-      "route_detail": "리워드샵에서 모바일 상품권 교환 (현금 이체 없음 · 네이버페이 금액권은 3,000원부터)",
-      "note": "미가입 — 알림·링크 전용 방침. 12/8 공지 ‘AI 응답 실시간 차단·적립 포인트 미지급’.",
-      "source": "공식 리워드 안내 최소 전환 1,000P / 1일 최대 100,000P",
-      "confidence": "official",
-      "status_label": "가입·인증 대기",
-      "pct": 0.0,
-      "remain": 1000
-    },
-    {
-      "name": "엠브레인 패널파워",
-      "site": "panel.co.kr",
-      "url": "https://www.panel.co.kr",
-      "status": "pending",
-      "points": 0,
-      "unit": "P",
-      "min_": 10000,
-      "min_label": "10,000원",
-      "route": "cash",
-      "route_label": "현금 계좌",
-      "route_detail": "1만원부터 · 월 2회(15일·말일 기준 5영업일 내) · 네이버페이는 5,000원부터",
-      "note": "미가입 — PASS 본인인증 차례. 마케팅 수신은 미체크로 진행.",
-      "source": "공식 FAQ·적립금 사용 안내 1만원부터",
-      "confidence": "ref",
-      "status_label": "가입·인증 대기",
-      "pct": 0.0,
-      "remain": 10000
-    },
-    {
-      "name": "한국리서치",
-      "site": "hrc-ms.com",
-      "url": "https://www.hrc-ms.com",
-      "status": "pending",
-      "points": 0,
-      "unit": "P",
-      "min_": 0,
-      "min_label": "기준 없음",
-      "route": "cash",
-      "route_label": "현금 자동 입금",
-      "route_detail": "출금 신청 없이 매월 20일 등록 계좌로 자동 입금 (현금 100%)",
-      "note": "미가입 — 본인인증 차례. 가입 후 1·2차 기초설문까지 마쳐야 패널 등록 완료.",
-      "source": "공식 안내 매월 20일 자동 정산",
-      "confidence": "official",
-      "status_label": "가입·인증 대기",
-      "pct": 100.0,
-      "remain": null
-    },
-    {
-      "name": "R패널",
-      "site": "panel.randr.co.kr",
-      "url": "https://panel.randr.co.kr",
-      "status": "pending",
-      "points": 0,
-      "unit": "P",
-      "min_": 10000,
-      "min_label": "10,000P",
-      "route": "cash",
-      "route_label": "현금 계좌",
-      "route_detail": "1만원 단위 신청 · 신청일 기준 익월 10일 입금 · 본인 명의 계좌만",
-      "note": "미가입 — 휴대폰·이메일 인증 차례. 가입 시 입금 계좌 등록이 필수.",
-      "source": "공식 공지 10,000P 이상",
-      "confidence": "official",
-      "status_label": "가입·인증 대기",
-      "pct": 0.0,
-      "remain": 10000
-    },
-    {
-      "name": "티패널",
-      "site": "tpanel.kr",
-      "url": "https://www.tpanel.kr",
-      "status": "blocked",
-      "points": 0,
-      "unit": "P",
-      "min_": 5000,
-      "min_label": "5,000P",
-      "route": "cash",
-      "route_label": "현금 계좌",
-      "route_detail": "5,000원부터 5,000원 단위, 최대 5만원 · 본인 명의 계좌 (기프티콘 3,000/5,000/10,000원)",
-      "note": "진행 불가 — 가입 약관에 ‘AI 에이전트·생성형 AI 자동 가입 금지’ 명시. 직접 가입만 가능.",
-      "source": "공식 적립금 안내 5,000원부터",
-      "confidence": "official",
-      "status_label": "진행 불가",
-      "pct": 0.0,
-      "remain": 5000
-    },
-    {
-      "name": "패널퀸",
-      "site": "panel-queen.com",
-      "url": "https://www.panel-queen.com:7458",
-      "status": "blocked",
-      "points": 0,
-      "unit": "P",
-      "min_": 5000,
-      "min_label": "5,000P",
-      "route": "cash",
-      "route_label": "현금 계좌",
-      "route_detail": "5,000P 단위 신청 · 영업일 1~7일 내 입금 · 상품권 교환 없음",
-      "note": "진행 불가 — ‘비정상적인 신규 가입으로 일시적으로 신규 가입 중단’ 안내, 재개 시점 미공지.",
-      "source": "공식 가입 화면·출금 안내 5,000P",
-      "confidence": "ref",
-      "status_label": "진행 불가",
-      "pct": 0.0,
-      "remain": 5000
+     "label": "이슈앤뉴스 · 2026년 언론 신뢰도",
+     "pts": "50P · ~12/11",
+     "url": "https://www.dooit.co.kr/survey/view/index/197296"
     }
-  ],
-  "events": [
-    {
-      "slot": "11시",
-      "org": "한국해양수산과학기술진흥원",
-      "title": "KIMST INSIGHT 4차 웹진 만족도 조사",
-      "prize": "커피 기프티콘 1만원",
-      "people": "200명",
-      "deadline": "2026-12-11",
-      "announce": null,
-      "method": "네이버폼 8문항 (로그인 없이 · 개별 통보)",
-      "link": "https://form.naver.com/response/KW7mvLRJEp2"
-    },
-    {
-      "slot": "11시",
-      "org": "한국과학기술단체총연합회",
-      "title": "2026 올해의 10대 과학기술 뉴스 투표",
-      "prize": "갤럭시 Z폴드8 1명·워치9 1명·버즈온 2명·스탠리 5명 + 스타벅스 250명",
-      "people": "259명",
-      "deadline": "2026-12-14",
-      "announce": "2026-12-18",
-      "method": "자체 홈페이지 투표 (로그인 없이 · R&D 7+이슈 3)",
-      "link": "https://10news.kofst.or.kr/"
-    },
-    {
-      "slot": "11시",
-      "org": "행정안전부",
-      "title": "착한가격업소 및 홈페이지 이용자 만족도 조사",
-      "prize": "편의점 5,000원 100명 + 우수 의견 아이스크림 1만원 3명",
-      "people": "103명",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-23",
-      "method": "구글폼 5페이지 (로그인 없이)",
-      "link": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
-    },
-    {
-      "slot": "11시",
-      "org": "부천시",
-      "title": "생생부천 시민참여 '부천페이' 퀴즈 이벤트",
-      "prize": "아이스 아메리카노 100명",
-      "people": "100명",
-      "deadline": "2026-12-20",
-      "announce": "2026-12-23",
-      "method": "네이버폼 4페이지 (로그인 없이 · 정답 2027년 1월 6일)",
-      "link": "https://form.naver.com/response/7f6ZRebqA34"
-    },
-    {
-      "slot": "11시",
-      "org": "서울교통공사",
-      "title": "교통약자 배려문화 및 임산부 배려석 설문조사",
-      "prize": "올리브영 모바일상품권 5,000원",
-      "people": "50명",
-      "deadline": "2026-12-20",
-      "announce": "2026-12-30",
-      "method": "네이버폼 (로그인 없이 · 마지막 문항 연락처)",
-      "link": "https://form.naver.com/response/ILvbAn4zlZu"
-    },
-    {
-      "slot": "11시",
-      "org": "경기도의회",
-      "title": "경기도의회 홈페이지 만족도 설문조사",
-      "prize": "커피 기프티콘",
-      "people": "100명",
-      "deadline": "2026-12-18",
-      "announce": "2026-12-30",
-      "method": "네이버폼 23문항 (로그인 없이)",
-      "link": "https://form.naver.com/response/JW5aCRYrKp9"
-    },
-    {
-      "slot": "11시",
-      "org": "부산관광공사",
-      "title": "올 겨울, 나에게 필요한 부산처방은 이벤트",
-      "prize": "부산 온기 꾸러미(부기 파우치·때타월·비누 등)",
-      "people": "150명",
-      "deadline": "2027-01-04",
-      "announce": "2027-01-07",
-      "method": "네이버폼 (로그인 없이 · 처방 1개 + 장소·이유 + 배송지)",
-      "link": "https://form.naver.com/response/1I1QjQVzdER"
-    },
-    {
-      "slot": "11시",
-      "org": "국회예산정책처",
-      "title": "12월 재정 퀴즈 (유보통합 완성 시점)",
-      "prize": "모바일 커피쿠폰",
-      "people": "공지 없음",
-      "deadline": "2026-12-31",
-      "announce": null,
-      "method": "자체 퀴즈 페이지 (로그인 없이 · 정답 2030년)",
-      "link": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020"
-    },
-    {
-      "slot": "11시",
-      "org": "한국도로교통공단",
-      "title": "2026 안전운전통합민원 고객만족도 조사",
-      "prize": "온누리상품권 1만원 75명 + 우수 의견 3만원 5명",
-      "people": "80명",
-      "deadline": "2026-12-11",
-      "announce": null,
-      "method": "자체 설문 (로그인 없이 · 응답번호 26896)",
-      "link": "https://www.koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd"
-    },
-    {
-      "slot": "추가",
-      "org": "울산광역시 북구보건소",
-      "title": "2027 통합건강증진사업 주민 건강요구도 설문조사",
-      "prize": "커피 기프티콘",
-      "people": "30명",
-      "deadline": "2026-12-11",
-      "announce": null,
-      "method": "네이버폼 24문항 (로그인 없이 · 북구 주민)",
-      "link": "https://form.naver.com/response/2PdPV8BnFQs"
-    },
-    {
-      "slot": "오후",
-      "org": "가톨릭신문",
-      "title": "가톨릭 POLL 12월 「연말, 누구에게 따뜻한 마음을 전하고 싶으신가요」 설문",
-      "prize": "커피 쿠폰",
-      "people": "미공지",
-      "deadline": "2026-12-16",
-      "announce": "2026-12-27",
-      "method": "네이버폼 10문항 · 로그인 없이",
-      "link": "https://form.naver.com/response/AZD56H6v5ni"
-    }
-  ],
-  "persona": {
-    "기본": [
-      "남성",
-      "30대 후반",
-      "광역시 거주",
-      "기혼 · 2인 가구"
-    ],
-    "직업": [
-      "일반 기업 사무직",
-      "기획·운영·영업지원"
-    ],
-    "생활": [
-      "스마트폰·노트북·태블릿",
-      "모바일 간편결제 매일",
-      "주식·ETF·적금"
-    ],
-    "소비·여가": [
-      "쿠팡·네이버쇼핑 주 2~3회",
-      "편의점·대형마트 주 2~3회",
-      "카페 주 4회",
-      "배달앱 주 2~3회",
-      "OTT 3개",
-      "국내여행 연 2~3회 · 해외 연 1~2회"
-    ]
+   ]
   },
-  "rules": [
-    [
-      "매일 18:30 · 패널 12곳 순회",
-      "출석체크, 퀵폴·일간 오피니언, 새 본조사를 사이트별로 확인하고 참여한다."
-    ],
-    [
-      "초대 메일은 스팸함까지",
-      "1회용 링크·조기 마감 설문은 발견 당일 바로 처리한다."
-    ],
-    [
-      "매일 11:00 · 건수 제한 없음",
-      "구글폼·무로그인 자체설문 중 당첨 50명 이상만, 0원으로 응모하고 SNS·본인인증 건은 직접 참여 링크로 전달한다."
-    ],
-    [
-      "본인인증·보안문자는 즉시 요청",
-      "막히면 임의로 넘기지 않고 사용자에게 요청한 뒤 이어서 진행한다."
-    ],
-    [
-      "출금은 현금 계좌 우선",
-      "상품권만 가능한 곳은 네이버페이 포인트 전환으로 정리한다."
-    ],
-    [
-      "가입 원칙",
-      "추천코드·추천인은 입력하지 않고, 선택 동의(광고·마케팅)는 모두 미체크로 둔다."
-    ],
-    [
-      "기록",
-      "응모 내역·당첨자 발표일·제외 사유를 노트에 남겨 중복 응모를 막는다."
-    ]
+  {
+   "name": "라쿠텐 인사이트",
+   "site": "member.insight.rakuten.kr",
+   "url": "https://member.insight.rakuten.kr",
+   "status": "active",
+   "points": 468,
+   "unit": "P",
+   "min_": 3000,
+   "min_label": "현금 3,000P",
+   "route": "cash",
+   "route_label": "현금 계좌 (N페이 5,000P)",
+   "route_detail": "계좌 이체 3,000P부터(수수료 없음) · 네이버페이·문화상품권은 5,000P부터 · 계좌 미등록",
+   "note": "12/11 로그인·설문 탭 확인 — 참여 가능 설문 0건, 4일째 첫 주 방문 보너스는 리워드 내역에 아직 없음 · 잔액 468P 유지 · 남은 프로필 2종(직업·건강 +710P)은 민감정보 국외이전 동의 필요해 미완료 · 현금 3,000P까지 2,532P.",
+   "source": "공식 포인트샵 최소 조건 3,000원",
+   "confidence": "official",
+   "status_label": "가입 완료",
+   "pct": 15.6,
+   "remain": 2532
+  },
+  {
+   "name": "패널나우",
+   "site": "panelnow.co.kr",
+   "url": "https://www.panelnow.co.kr",
+   "status": "blocked",
+   "points": 54,
+   "unit": "P",
+   "min_": 2000,
+   "min_label": "2,000P",
+   "route": "cash",
+   "route_label": "현금 계좌 (N페이 3,000P)",
+   "route_detail": "현금 2,000P 단위(월~일 신청 → 다음 주 월~수 입금) · 네이버페이 3,000P · 계좌 미등록",
+   "note": "⚠️ 12/11 로그인 시 ‘사이트 이용 정책에 따라 현재 계정을 이용할 수 없어요 — 고객센터 문의’ 차단 → 설문·출석·잔액 확인 모두 불가(마지막 확인 잔액 54P). 12/10 ‘설문 응답 품질 문제’ 제한에 이은 계정 이용 제한.",
+   "source": "공식 FAQ 2,000P 단위",
+   "confidence": "official",
+   "status_label": "이용 제한",
+   "pct": 2.7,
+   "remain": 1946
+  },
+  {
+   "name": "헤이폴",
+   "site": "heypoll.co.kr",
+   "url": "https://www.heypoll.co.kr",
+   "status": "active",
+   "points": 166,
+   "unit": "P",
+   "min_": 100,
+   "min_label": "100P",
+   "route": "gift",
+   "route_label": "네이버페이 전환",
+   "route_detail": "네이버페이·CJ ONE·OK캐쉬백·L포인트·해피포인트로 100P 단위 전환 (현금 출금 없음 · 월 10만P 한도)",
+   "note": "12/11 출석체크 +1P(누적 166P · 이번 달 2일째) · 남은 것: 프로파일 서베이 6종(각 5P · 1일차 3 + 3일차 3) · 퀵서베이 2건(소비자 인식 2P 선착순 1.5배 732/2000 · 프렌즈 BI·광고 15P 37/40) · 투표 227건 · 서베이 0P · AI 대리 참여 금지 → 링크만 전달.",
+   "source": "공식 전환 안내 최소 100P · 100P 단위",
+   "links": [
+    {
+     "label": "프로파일 6종(각 5P)",
+     "pts": "30P",
+     "url": "https://www.heypoll.co.kr/profile-surveys"
+    },
+    {
+     "label": "퀵서베이 · 소비자 인식 조사",
+     "pts": "2P · 732/2000 · ~12/15",
+     "url": "https://www.heypoll.co.kr/survey/quick-surveys/718905"
+    },
+    {
+     "label": "퀵서베이 · 프렌즈 BI 및 광고",
+     "pts": "15P · 37/40 · ~12/16",
+     "url": "https://www.heypoll.co.kr/survey/quick-surveys/718897"
+    },
+    {
+     "label": "투표 227건",
+     "pts": "건당 1P",
+     "url": "https://www.heypoll.co.kr/survey/polls"
+    },
+    {
+     "label": "네이버페이 전환",
+     "pts": "100P 단위",
+     "url": "https://www.heypoll.co.kr/points?tab=transfers"
+    }
+   ],
+   "confidence": "ref",
+   "status_label": "가입 완료",
+   "pct": 100.0,
+   "remain": 0
+  },
+  {
+   "name": "나우앤서베이",
+   "site": "nownsurvey.com",
+   "url": "https://www.nownsurvey.com",
+   "status": "active",
+   "points": 0,
+   "unit": "나우캐시",
+   "min_": 10000,
+   "min_label": "10,000캐시",
+   "route": "cash",
+   "route_label": "현금 계좌",
+   "route_detail": "나우캐시 1캐시=1원 · 10,000캐시부터 본인 명의 계좌(수수료 없음) · 신청분 익월 5일 지급 · 캐시몰 상품 구매 가능",
+   "note": "12/11 로그인 확인(0캐시) · 패널 설문은 LG xboom(300캐시) 112/110 마감, 연구조사(500캐시)는 만 55~65세 조건부 · 설문 광장은 나우캐시 없는 학술·자기진단 설문뿐 · 웹 일일 출석 없음.",
+   "source": "공식 나우캐시 안내 10,000캐시 이상",
+   "confidence": "official",
+   "status_label": "가입 완료",
+   "pct": 0.0,
+   "remain": 10000
+  },
+  {
+   "name": "한국갤럽패널",
+   "site": "panel.gallup.co.kr",
+   "url": "https://panel.gallup.co.kr",
+   "status": "pending",
+   "points": 0,
+   "unit": "P",
+   "min_": 1000,
+   "min_label": "1,000P",
+   "route": "gift",
+   "route_label": "상품권 → 네이버페이",
+   "route_detail": "리워드샵에서 모바일 상품권 교환 (현금 이체 없음 · 네이버페이 금액권은 3,000원부터)",
+   "note": "미가입 — 알림·링크 전용 방침. 12/8 공지 ‘AI 응답 실시간 차단·적립 포인트 미지급’.",
+   "source": "공식 리워드 안내 최소 전환 1,000P / 1일 최대 100,000P",
+   "confidence": "official",
+   "status_label": "가입·인증 대기",
+   "pct": 0.0,
+   "remain": 1000
+  },
+  {
+   "name": "엠브레인 패널파워",
+   "site": "panel.co.kr",
+   "url": "https://www.panel.co.kr",
+   "status": "pending",
+   "points": 0,
+   "unit": "P",
+   "min_": 10000,
+   "min_label": "10,000원",
+   "route": "cash",
+   "route_label": "현금 계좌",
+   "route_detail": "1만원부터 · 월 2회(15일·말일 기준 5영업일 내) · 네이버페이는 5,000원부터",
+   "note": "미가입 — PASS 본인인증 차례. 마케팅 수신은 미체크로 진행.",
+   "source": "공식 FAQ·적립금 사용 안내 1만원부터",
+   "confidence": "ref",
+   "status_label": "가입·인증 대기",
+   "pct": 0.0,
+   "remain": 10000
+  },
+  {
+   "name": "한국리서치",
+   "site": "hrc-ms.com",
+   "url": "https://www.hrc-ms.com",
+   "status": "pending",
+   "points": 0,
+   "unit": "P",
+   "min_": 0,
+   "min_label": "기준 없음",
+   "route": "cash",
+   "route_label": "현금 자동 입금",
+   "route_detail": "출금 신청 없이 매월 20일 등록 계좌로 자동 입금 (현금 100%)",
+   "note": "미가입 — 본인인증 차례. 가입 후 1·2차 기초설문까지 마쳐야 패널 등록 완료.",
+   "source": "공식 안내 매월 20일 자동 정산",
+   "confidence": "official",
+   "status_label": "가입·인증 대기",
+   "pct": 100.0,
+   "remain": null
+  },
+  {
+   "name": "R패널",
+   "site": "panel.randr.co.kr",
+   "url": "https://panel.randr.co.kr",
+   "status": "pending",
+   "points": 0,
+   "unit": "P",
+   "min_": 10000,
+   "min_label": "10,000P",
+   "route": "cash",
+   "route_label": "현금 계좌",
+   "route_detail": "1만원 단위 신청 · 신청일 기준 익월 10일 입금 · 본인 명의 계좌만",
+   "note": "미가입 — 휴대폰·이메일 인증 차례. 가입 시 입금 계좌 등록이 필수.",
+   "source": "공식 공지 10,000P 이상",
+   "confidence": "official",
+   "status_label": "가입·인증 대기",
+   "pct": 0.0,
+   "remain": 10000
+  },
+  {
+   "name": "티패널",
+   "site": "tpanel.kr",
+   "url": "https://www.tpanel.kr",
+   "status": "blocked",
+   "points": 0,
+   "unit": "P",
+   "min_": 5000,
+   "min_label": "5,000P",
+   "route": "cash",
+   "route_label": "현금 계좌",
+   "route_detail": "5,000원부터 5,000원 단위, 최대 5만원 · 본인 명의 계좌 (기프티콘 3,000/5,000/10,000원)",
+   "note": "진행 불가 — 가입 약관에 ‘AI 에이전트·생성형 AI 자동 가입 금지’ 명시. 직접 가입만 가능.",
+   "source": "공식 적립금 안내 5,000원부터",
+   "confidence": "official",
+   "status_label": "진행 불가",
+   "pct": 0.0,
+   "remain": 5000
+  },
+  {
+   "name": "패널퀸",
+   "site": "panel-queen.com",
+   "url": "https://www.panel-queen.com:7458",
+   "status": "blocked",
+   "points": 0,
+   "unit": "P",
+   "min_": 5000,
+   "min_label": "5,000P",
+   "route": "cash",
+   "route_label": "현금 계좌",
+   "route_detail": "5,000P 단위 신청 · 영업일 1~7일 내 입금 · 상품권 교환 없음",
+   "note": "진행 불가 — ‘비정상적인 신규 가입으로 일시적으로 신규 가입 중단’ 안내, 재개 시점 미공지.",
+   "source": "공식 가입 화면·출금 안내 5,000P",
+   "confidence": "ref",
+   "status_label": "진행 불가",
+   "pct": 0.0,
+   "remain": 5000
+  }
+ ],
+ "events": [
+  {
+   "slot": "11시",
+   "org": "대구광역시 동구",
+   "title": "2026 대구 동구 SNS 만족도 조사",
+   "prize": "스타벅스 커피 기프티콘",
+   "people": "100명",
+   "deadline": "2026-12-16",
+   "announce": "2026-12-17",
+   "method": "네이버폼 (로그인 없이 · 개별 연락)",
+   "link": "https://form.naver.com/response/GhwLDjRGJCO"
+  },
+  {
+   "slot": "11시",
+   "org": "새만금개발공사",
+   "title": "2026년 홈페이지 만족도 조사",
+   "prize": "이디야 아이스 아메리카노",
+   "people": "60명",
+   "deadline": "2026-12-20",
+   "announce": "2026-12-23",
+   "method": "네이버폼 5페이지 (로그인 없이 · 누리집 공지)",
+   "link": "https://form.naver.com/response/JwRc40jOXhC"
+  },
+  {
+   "slot": "11시",
+   "org": "새만금개발공사",
+   "title": "2026년 SNS 만족도 조사",
+   "prize": "BBQ 치킨 5명+컴포즈 아메리카노 40명",
+   "people": "45명",
+   "deadline": "2026-12-20",
+   "announce": "2026-12-23",
+   "method": "네이버폼 4페이지 (로그인 없이 · SNS 공지)",
+   "link": "https://form.naver.com/response/HZwQYgDCD8g"
+  },
+  {
+   "slot": "11시",
+   "org": "국민연금공단",
+   "title": "새 단장 기념 초성 퀴즈 (정답 국민연금 온에어)",
+   "prize": "다이소 모바일 금액권 5,000원",
+   "people": "60명",
+   "deadline": "2026-12-17",
+   "announce": "개별 발송",
+   "method": "네이버폼 2문항 (로그인 없이)",
+   "link": "https://form.naver.com/response/Gnh9pnSDruM"
+  },
+  {
+   "slot": "11시",
+   "org": "부산항만공사",
+   "title": "북항 재개발사업 국민체감도 설문조사",
+   "prize": "커피 쿠폰",
+   "people": "50명",
+   "deadline": "2026-12-13",
+   "announce": null,
+   "method": "네이버폼 6페이지 (로그인 없이)",
+   "link": "https://form.naver.com/response/4Jz7MccI3Pr"
+  },
+  {
+   "slot": "11시",
+   "org": "대전시설관리공단",
+   "title": "2026 경영 우수사례 온라인 시민 투표",
+   "prize": "모바일 기프티콘",
+   "people": "40명",
+   "deadline": "2026-12-16",
+   "announce": null,
+   "method": "네이버폼 우수사례 2건 선택 (로그인 없이)",
+   "link": "https://form.naver.com/response/5KJcWLUo9M2"
+  },
+  {
+   "slot": "11시",
+   "org": "영화진흥위원회",
+   "title": "웹진 「한국영화」 독자 리뉴얼 만족도 설문",
+   "prize": "커피 기프티콘",
+   "people": "20명",
+   "deadline": "2026-12-20",
+   "announce": null,
+   "method": "구글폼 2페이지 (로그인 없이 · 개별 연락)",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSdOXkOMQK3WrEf418J2SZU-m1ZLf08PSopJMt83g4qregvMsw/viewform"
+  },
+  {
+   "slot": "11시",
+   "org": "시흥도시공사",
+   "title": "혁신·ESG 아이디어 공모전 시민 선호도 투표",
+   "prize": "시흥화폐 시루 5,000원",
+   "people": "10명",
+   "deadline": "2026-12-16",
+   "announce": null,
+   "method": "네이버폼 아이디어 10건 평가 (로그인 없이)",
+   "link": "https://form.naver.com/response/5EPzKOKYNv9"
+  },
+  {
+   "slot": "11시",
+   "org": "창원문화재단",
+   "title": "웹진 문화누리 12월호 오픈북 퀴즈",
+   "prize": "커피 쿠폰",
+   "people": "5명",
+   "deadline": "2026-12-15",
+   "announce": "개별 연락",
+   "method": "구글폼 4문항 (로그인 없이 · 정답 제출)",
+   "link": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform"
+  }
+ ],
+ "persona": {
+  "기본": [
+   "남성",
+   "1988년생 (만 38세)",
+   "울산광역시 북구",
+   "기혼 · 2인 가구",
+   "전문대졸"
   ],
-  "public_note": "공개용 정제본 · 이름·연락처·주소·계좌·아이디는 제거했습니다."
+  "직업·소득": [
+   "일반 기업 직장인 (기획·운영·영업지원)",
+   "세전 연 4,800만 원 내외",
+   "시장조사·리서치·광고·유통 종사자 없음"
+  ],
+  "생활": [
+   "국산 SUV",
+   "알뜰 KT 4G",
+   "스마트폰·노트북·태블릿",
+   "국민·우리은행 / 카드 2장(월 30~50만 원)",
+   "네이버페이·카카오페이·토스 매일",
+   "주식·ETF·적금",
+   "실손·자동차·운전자보험"
+  ],
+  "소비·여가": [
+   "쿠팡(와우)·네이버쇼핑 주 2~3회",
+   "편의점·대형마트 주 2~3회",
+   "카페 주 4회",
+   "배달앱 주 2~3회",
+   "음주 주 1~2회",
+   "OTT 3개",
+   "여행 연 1~2회 해외·2~3회 국내"
+  ]
+ },
+ "rules": [
+  [
+   "매일 18:30 · 패널 12곳 순회",
+   "출석체크, 퀵폴·일간 오피니언, 새 본조사를 사이트별로 확인하고 참여한다."
+  ],
+  [
+   "초대 메일은 스팸함까지",
+   "1회용 링크·조기 마감 설문은 발견 당일 바로 처리한다."
+  ],
+  [
+   "매일 11:00 · 건수 제한 없음",
+   "구글폼·무로그인 자체설문 중 당첨 50명 이상만, 0원으로 응모하고 SNS·본인인증 건은 직접 참여 링크로 전달한다."
+  ],
+  [
+   "본인인증·보안문자는 즉시 요청",
+   "막히면 임의로 넘기지 않고 사용자에게 요청한 뒤 이어서 진행한다."
+  ],
+  [
+   "출금은 현금 계좌 우선",
+   "상품권만 가능한 곳은 네이버페이 포인트 전환으로 정리한다."
+  ],
+  [
+   "가입 원칙",
+   "추천코드·추천인은 입력하지 않고, 선택 동의(광고·마케팅)는 모두 미체크로 둔다."
+  ],
+  [
+   "기록",
+   "응모 내역·당첨자 발표일·제외 사유를 노트에 남겨 중복 응모를 막는다."
+  ]
+ ]
 }
